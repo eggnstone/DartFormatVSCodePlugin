@@ -6,3 +6,7 @@
 *.vsix
 
 .claude/settings.local.json
+
+# Async workflow - PUBLIC REPO: ignore the whole folder.
+# Committing thoughts.md would publish raw thought-dumps. See .claude/ProjectSync.md.
+.async/
